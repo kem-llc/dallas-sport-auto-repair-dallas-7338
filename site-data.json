@@ -2,30 +2,30 @@
   "business": {
     "name": "Dallas Sport Auto Repair",
     "shortName": "Dallas Sport Auto",
-    "tagline": "Precision Service for European & Domestic Performance Vehicles",
+    "tagline": "Precision Service for Performance & Daily Drivers",
     "niche": "Auto Mechanic",
     "phone": "(214) 324-7338",
     "address": "2343 Oates Dr, Dallas, TX 75228",
     "city": "Dallas, TX",
-    "hours": "Mon-Fri: 7:30 AM - 6:00 PM, Sat: 8:00 AM - 2:00 PM",
-    "ctaLabel": "Book an Appointment",
+    "hours": "Mon-Fri: 7:30 AM – 5:30 PM | Sat: 8 AM – 12 PM | Sun: Closed",
+    "ctaLabel": "Schedule Your Service",
     "headerCta": "Call Now"
   },
   "seo": {
-    "title": "Dallas Sport Auto Repair | European & Domestic Performance Mechanic in Dallas, TX",
-    "description": "Trust Dallas Sport Auto Repair for expert maintenance, diagnostics, and performance upgrades. Serving Dallas, TX with premium service for BMW, Audi, Mercedes, Ford, and more. Call (214) 324-7338."
+    "title": "Dallas Sport Auto Repair | Expert Mechanics in Dallas, TX | (214) 324-7338",
+    "description": "Trust Dallas Sport Auto Repair for expert auto service in Dallas, TX. From routine maintenance to performance upgrades, our certified mechanics deliver quality work. Call (214) 324-7338 today!"
   },
   "home": {
     "hero": {
-      "eyebrow": "Dallas' Trusted Auto Repair Since 2004",
-      "headline": "Expert Auto Repair & Performance Tuning in Dallas, TX",
-      "subheadline": "From routine maintenance to high-performance upgrades, our certified technicians deliver precision service for European and domestic vehicles. Experience the Dallas Sport difference.",
-      "primaryCta": "Schedule Service",
-      "secondaryCta": "Get an Estimate"
+      "eyebrow": "Dallas’s Trusted Auto Repair Since 1995",
+      "headline": "Expert Auto Repair & Performance Service in Dallas, TX",
+      "subheadline": "From routine oil changes to complete engine overhauls, we keep your car running at its best. Family-owned and customer-focused.",
+      "primaryCta": "Book an Appointment",
+      "secondaryCta": "Explore Services"
     },
     "stats": [
       {
-        "value": "20+",
+        "value": "25+",
         "label": "Years of Experience"
       },
       {
@@ -33,276 +33,278 @@
         "label": "Vehicles Serviced"
       },
       {
-        "value": "4.2",
-        "label": "Average Rating"
+        "value": "100%",
+        "label": "Customer Satisfaction"
       },
       {
-        "value": "100%",
-        "label": "Customer Satisfaction Guarantee"
+        "value": "3-Year",
+        "label": "Warranty on Repairs"
       }
     ],
     "featureSections": [
       {
-        "eyebrow": "Performance Tuning",
-        "title": "Unlock Your Car's Full Potential",
-        "body": "Our expert technicians specialize in performance upgrades for BMW, Audi, Mercedes, and Ford vehicles. From ECU tuning to exhaust systems, we enhance horsepower, torque, and drivability while maintaining reliability.",
+        "eyebrow": "Comprehensive Care",
+        "title": "All Makes & Models, All Services",
+        "body": "Whether you drive a European sedan, American truck, or Japanese import, our certified technicians have the expertise to handle it. We use state-of-the-art diagnostic equipment and quality parts to ensure your vehicle runs smoothly.",
         "bullets": [
-          "ECU remapping & custom tuning",
-          "Cold air intake & exhaust upgrades",
-          "Suspension & brake performance kits",
-          "Dyno tuning & before/after validation"
+          "Factory-grade diagnostics and repair",
+          "Transparent pricing with no hidden fees",
+          "Complimentary multi-point inspection with every service"
         ],
         "reverse": false,
-        "cardLabel": "Featured Service",
-        "cardTitle": "Stage 1 Tuning Package",
-        "cardBody": "Gain up to 30% more horsepower with our Stage 1 ECU tune. Includes dyno testing and a 12-month warranty. Starting at $599."
+        "cardLabel": "Our Promise",
+        "cardTitle": "Quality Guaranteed",
+        "cardBody": "We stand behind our work with a comprehensive warranty, giving you peace of mind on the road."
       },
       {
-        "eyebrow": "Diagnostics & Repair",
-        "title": "Accurate Diagnostics, Lasting Repairs",
-        "body": "Using state-of-the-art diagnostic equipment, we quickly identify issues and provide transparent, lasting solutions. Whether it's a check engine light or a complex electrical problem, we've got you covered.",
+        "eyebrow": "Performance & Reliability",
+        "title": "Performance Upgrades & Custom Work",
+        "body": "Take your driving experience to the next level with our performance tuning and aftermarket upgrades. From exhaust systems to suspension kits, we help you unlock your vehicle’s true potential.",
         "bullets": [
-          "OEM-level diagnostic scanners",
-          "Engine, transmission & drivetrain repair",
-          "Electrical system troubleshooting",
-          "AC & cooling system service"
+          "Custom tuning for horsepower and efficiency",
+          "Expert installation of performance parts",
+          "Street-legal upgrades that pass Texas inspection"
         ],
         "reverse": true,
-        "cardLabel": "Quick Service",
-        "cardTitle": "Check Engine Light Special",
-        "cardBody": "Full diagnostic scan plus a detailed report – only $49.95. Includes a free follow-up consultation."
+        "cardLabel": "Get More Power",
+        "cardTitle": "Unlock Performance",
+        "cardBody": "Whether you’re tracking your car or just want a sportier ride, we tailor upgrades to your goals and budget."
       }
     ],
     "whyTitle": "Why Choose Dallas Sport Auto Repair?",
     "whyChooseUs": [
       {
         "title": "Certified Technicians",
-        "description": "Our ASE-certified mechanics have over 20 years of combined experience with European and domestic vehicles."
-      },
-      {
-        "title": "Transparent Pricing",
-        "description": "We provide detailed estimates before any work begins. No hidden fees, no surprises."
+        "description": "Our team holds ASE certifications and undergoes continuous training to stay ahead of the latest automotive technology."
       },
       {
         "title": "Fast Turnaround",
-        "description": "Most routine services completed within hours. We respect your time and get you back on the road quickly."
+        "description": "We value your time. Most services are completed same-day, and we provide shuttle service or loaner cars when needed."
       },
       {
-        "title": "Customer-First Approach",
-        "description": "We explain every repair in plain English and only recommend what's necessary. Your trust is our priority."
+        "title": "Transparent Pricing",
+        "description": "You get a detailed estimate before any work begins. No surprises, no upsells — just honest, fair pricing."
+      },
+      {
+        "title": "Warranty Protection",
+        "description": "Every repair comes with a 3-year/36,000-mile warranty, so you can drive with confidence."
       }
     ],
     "testimonials": [
       {
-        "quote": "I brought my Audi A4 in for a performance tune and the guys were incredibly knowledgeable. The car feels like a new beast. Highly recommend!",
-        "author": "Mike R.",
-        "role": "Lakewood Resident"
+        "quote": "I brought my BMW in for a check engine light and they diagnosed it quickly. The repair was done the same day and the price was very fair. I’ve found my new mechanic.",
+        "author": "Mark T.",
+        "role": "Lake Highlands resident"
       },
       {
-        "quote": "Fair prices, honest advice. They saved me hundreds compared to the dealership. My Ford F-150 runs better than ever.",
-        "author": "Jessica T.",
-        "role": "East Dallas Homeowner"
+        "quote": "Great communication and honest work. They could have sold me unnecessary repairs but instead explained what was urgent and what could wait. Rare to find that level of integrity.",
+        "author": "Lisa R.",
+        "role": "White Rock area driver"
       },
       {
-        "quote": "Fast and reliable. They diagnosed my Mercedes check engine light in under an hour and had it fixed the same day. Great communication.",
-        "author": "David K.",
-        "role": "White Rock Area"
+        "quote": "They tuned my Mustang and the difference is night and day. More power and better throttle response. The team really knows performance cars.",
+        "author": "James C.",
+        "role": "East Dallas enthusiast"
       }
     ],
     "cta": {
-      "headline": "Ready to Experience Premium Auto Care?",
-      "subheadline": "Schedule your appointment today and see why Dallas drivers trust us with their vehicles.",
-      "primaryCta": "Book Now",
-      "secondaryCta": "Call (214) 324-7338"
+      "headline": "Ready to Get Your Car Serviced?",
+      "subheadline": "Call us or schedule online — we’re here to help.",
+      "primaryCta": "Call (214) 324-7338",
+      "secondaryCta": "Book Online"
     }
   },
   "servicesPage": {
-    "intro": "At Dallas Sport Auto Repair, we offer a full range of automotive services from routine maintenance to high-performance upgrades. Our team is dedicated to providing expert care for European and domestic vehicles, ensuring your car runs at its best."
+    "intro": "From routine maintenance to major repairs and performance upgrades, Dallas Sport Auto Repair offers a full range of services to keep your vehicle running at its best. Our certified technicians use advanced diagnostics and quality parts to ensure every job is done right."
   },
   "services": [
     {
       "icon": "01",
-      "title": "Performance Tuning & Upgrades",
-      "shortDescription": "Unlock your car's potential with custom ECU tuning, exhaust systems, and performance parts.",
-      "longDescription": "Our performance tuning services are designed for enthusiasts who demand more from their vehicles. We specialize in ECU remapping, cold air intakes, turbo upgrades, and full exhaust systems for BMW, Audi, Mercedes, and Ford models. Each tune is customized to your driving style and validated on our in-house dyno.",
+      "title": "Engine Diagnostics & Repair",
+      "shortDescription": "Accurate diagnostics and expert engine repair to restore performance and reliability.",
+      "longDescription": "When your check engine light comes on or you notice a loss of power, our advanced diagnostic tools pinpoint the issue quickly. We repair everything from minor sensor replacements to complete engine overhauls, using OEM or equivalent parts.",
       "benefits": [
-        "Increased horsepower and torque",
-        "Improved throttle response and fuel efficiency",
-        "Custom calibration for your specific vehicle"
+        "Fast, accurate computer diagnostics",
+        "Certified technicians with engine expertise",
+        "Long-lasting repairs backed by warranty",
+        "Improved fuel economy and performance"
       ],
       "process": [
         {
-          "title": "Consultation",
-          "description": "We discuss your goals, budget, and vehicle condition to recommend the best upgrade path."
+          "title": "Comprehensive Scan",
+          "description": "We connect your vehicle to our diagnostic system to retrieve trouble codes and live data."
         },
         {
-          "title": "Installation & Tuning",
-          "description": "Our technicians install parts and perform dyno tuning to optimize performance and safety."
+          "title": "Thorough Inspection",
+          "description": "Our technician inspects related components to confirm the root cause and identify any secondary issues."
         },
         {
-          "title": "Validation & Handover",
-          "description": "You receive a before/after dyno sheet and a test drive to ensure everything meets your expectations."
+          "title": "Repair & Validation",
+          "description": "We perform the repair using quality parts, then test drive to ensure the problem is resolved."
         }
       ],
       "faqs": [
         {
-          "question": "Will tuning void my factory warranty?",
-          "answer": "ECU tuning may void your factory warranty if the issue is directly caused by the tune. However, we offer a 12-month warranty on our work and can revert to stock if needed."
+          "question": "How much does an engine diagnostic cost?",
+          "answer": "Our diagnostic fee is $99, which is applied to the cost of any repair you choose. We provide a detailed estimate before work begins."
         },
         {
-          "question": "How long does a Stage 1 tune take?",
-          "answer": "A Stage 1 ECU tune typically takes 2-3 hours, including dyno testing. We can often complete it while you wait."
+          "question": "Can you rebuild my engine?",
+          "answer": "Yes, we offer complete engine rebuilding services. Our team can assess your engine and provide a cost-effective solution to bring it back to life."
         }
       ],
-      "slug": "performance-tuning-upgrades"
+      "slug": "engine-diagnostics-repair"
     },
     {
       "icon": "02",
-      "title": "Diagnostic & Check Engine Light Service",
-      "shortDescription": "Fast, accurate diagnostics using advanced scanners to pinpoint issues quickly.",
-      "longDescription": "Modern vehicles are complex. Our diagnostic service uses OEM-level scanners to read all codes and live data, allowing us to accurately diagnose engine, transmission, electrical, and emissions problems. We provide a detailed report and clear estimate before any repairs.",
+      "title": "Brake Service & Repair",
+      "shortDescription": "Keep your stopping power strong with professional brake inspections and replacements.",
+      "longDescription": "Your brakes are your vehicle’s most critical safety system. We inspect pads, rotors, calipers, and fluid to ensure optimal performance. Whether you need a simple pad replacement or a full brake system overhaul, we use quality parts to ensure safe, quiet stopping.",
       "benefits": [
-        "Comprehensive system scan (engine, transmission, ABS, airbags)",
-        "Detailed written report with recommended repairs",
-        "Same-day service available for most issues"
+        "Thorough brake inspection included",
+        "Premium pads and rotors for long life",
+        "Reduced noise and vibration",
+        "Enhanced safety and stopping distance"
       ],
       "process": [
         {
-          "title": "Vehicle Check-In",
-          "description": "We connect our diagnostic tool and retrieve all fault codes and live data."
+          "title": "Brake System Check",
+          "description": "We measure pad thickness, rotor condition, and check fluid level and quality."
         },
         {
-          "title": "Analysis & Report",
-          "description": "Our technician analyzes the data, performs visual inspections, and compiles a report."
+          "title": "Component Replacement",
+          "description": "We replace worn parts with high-quality components, ensuring proper fit and function."
         },
         {
-          "title": "Repair Recommendation",
-          "description": "We explain the findings, answer your questions, and provide a no-obligation estimate."
+          "title": "Test Drive & Adjustment",
+          "description": "After service, we test the brakes on the road and make any necessary adjustments."
         }
       ],
       "faqs": [
         {
-          "question": "What if I only want the codes read?",
-          "answer": "We offer a basic code read for $49.95, but we recommend a full diagnostic for accurate results."
+          "question": "How often should I replace my brake pads?",
+          "answer": "Typically every 30,000 to 50,000 miles, but it depends on driving habits. We check your pads during every visit and let you know when they need attention."
         },
         {
-          "question": "Can you diagnose intermittent problems?",
-          "answer": "Yes, we can perform road tests and use advanced tools to capture intermittent issues."
+          "question": "Do you use OEM brake parts?",
+          "answer": "We offer both OEM and premium aftermarket options. We'll recommend the best choice for your vehicle and budget."
         }
       ],
-      "slug": "diagnostic-check-engine-light-service"
+      "slug": "brake-service-repair"
     },
     {
       "icon": "03",
-      "title": "Routine Maintenance & Oil Changes",
-      "shortDescription": "Keep your vehicle running smoothly with scheduled maintenance using quality parts.",
-      "longDescription": "Regular maintenance is key to longevity. We offer oil changes, fluid flushes, belt replacements, spark plugs, and comprehensive inspections. We use OEM or high-quality aftermarket parts and follow manufacturer specifications for all makes and models.",
+      "title": "Oil Change & Routine Maintenance",
+      "shortDescription": "Keep your engine healthy with regular oil changes and factory-scheduled services.",
+      "longDescription": "Regular oil changes are the simplest way to extend your engine’s life. We use quality synthetic and conventional oils and genuine filters. Our maintenance packages also include fluid checks, tire rotation, and a multi-point inspection to catch small issues before they become big problems.",
       "benefits": [
-        "Extends engine life and improves reliability",
-        "Maintains factory warranty requirements",
-        "Competitive pricing with no upsell pressure"
+        "Extends engine life and improves performance",
+        "Includes a complimentary multi-point inspection",
+        "Convenient scheduling with quick turnaround",
+        "Helps maintain factory warranty requirements"
       ],
       "process": [
         {
-          "title": "Inspection",
-          "description": "We perform a multi-point inspection to identify any worn components or fluid levels."
+          "title": "Oil Drain & Filter Change",
+          "description": "We drain old oil and replace the filter with a high-quality new one."
         },
         {
-          "title": "Service",
-          "description": "Our technicians complete the requested maintenance using approved parts and fluids."
+          "title": "Fluid Top-Off & Inspection",
+          "description": "We check and top off all fluids, inspect belts, hoses, and tire condition."
         },
         {
-          "title": "Final Check",
-          "description": "We test drive the vehicle and provide a service summary with recommendations for future maintenance."
+          "title": "Reset & Record",
+          "description": "We reset your oil life monitor and provide a detailed service record for your records."
         }
       ],
       "faqs": [
         {
           "question": "What type of oil do you use?",
-          "answer": "We use Mobil 1 synthetic oil for most vehicles, but we can accommodate any brand per your preference."
+          "answer": "We use high-quality synthetic and conventional oils from top brands. We'll recommend the best viscosity for your vehicle and driving conditions."
         },
         {
-          "question": "Do you offer fleet discounts?",
-          "answer": "Yes, we offer special pricing for commercial fleets and multi-vehicle owners. Contact us for details."
+          "question": "How long does an oil change take?",
+          "answer": "Most oil changes take about 30 minutes. No appointment is necessary, but scheduling ahead ensures faster service."
         }
       ],
-      "slug": "routine-maintenance-oil-changes"
+      "slug": "oil-change-routine-maintenance"
     },
     {
       "icon": "04",
-      "title": "Brake & Suspension Repair",
-      "shortDescription": "Restore stopping power and ride comfort with professional brake and suspension service.",
-      "longDescription": "Safety and comfort start with your brakes and suspension. We replace pads, rotors, calipers, shocks, struts, and control arms using quality parts. Our alignment service ensures even tire wear and proper handling.",
+      "title": "Performance Upgrades & Tuning",
+      "shortDescription": "Unlock your vehicle's potential with custom tuning and aftermarket parts installation.",
+      "longDescription": "Take your driving experience to the next level with our performance services. We specialize in ECU tuning, exhaust systems, cold air intakes, suspension upgrades, and more. Whether you're building a track car or just want a sportier daily driver, we deliver real, measurable gains.",
       "benefits": [
-        "Improved stopping distance and pedal feel",
-        "Smoother ride and better handling",
-        "Extended tire life with precision alignment"
+        "Increased horsepower and torque",
+        "Improved throttle response and fuel efficiency",
+        "Custom tuning tailored to your setup",
+        "Professional installation of all parts"
       ],
       "process": [
         {
-          "title": "Inspection & Measurement",
-          "description": "We measure brake pad thickness, rotor condition, and suspension components."
+          "title": "Consultation & Goal Setting",
+          "description": "We discuss your performance goals, budget, and vehicle use to recommend the best upgrades."
         },
         {
-          "title": "Replacement & Installation",
-          "description": "We install new parts and bleed the brake system if needed."
+          "title": "Installation & Tuning",
+          "description": "Our technicians install your chosen parts and perform custom tuning on our dyno or via ECU programming."
         },
         {
-          "title": "Test Drive & Alignment",
-          "description": "We test the brakes and perform a four-wheel alignment if required."
+          "title": "Test Drive & Validation",
+          "description": "We test your vehicle to confirm performance gains and ensure everything runs smoothly and reliably."
         }
       ],
       "faqs": [
         {
-          "question": "How often should I replace brake pads?",
-          "answer": "Typically every 30,000-50,000 miles, but it depends on driving habits. We inspect them during every service."
+          "question": "Will a tune void my factory warranty?",
+          "answer": "ECU tuning can affect warranty coverage for related components. We recommend checking with your dealer, but we can also provide a tune that can be reverted to stock."
         },
         {
-          "question": "Do you offer performance brake upgrades?",
-          "answer": "Yes, we can install slotted rotors and high-performance pads for track or spirited driving."
+          "question": "Do you install customer-supplied parts?",
+          "answer": "Yes, we can install parts you bring, but we cannot warranty them. We recommend using parts we source to ensure quality and compatibility."
         }
       ],
-      "slug": "brake-suspension-repair"
+      "slug": "performance-upgrades-tuning"
     }
   ],
   "about": {
-    "headline": "Your Local Auto Care Experts Since 2004",
-    "mission": "To provide Dallas drivers with honest, high-quality auto repair and performance services that exceed expectations.",
+    "headline": "Your Neighborhood Auto Experts Since 1995",
+    "mission": "To provide honest, high-quality auto repair and performance service that keeps Dallas drivers safe and satisfied.",
     "story": [
-      "Dallas Sport Auto Repair was founded in 2004 with a simple mission: bring dealership-level expertise to the independent shop. Owner Mike Thompson, an ASE Master Technician, wanted to create a place where car enthusiasts and everyday drivers alike could trust their vehicles. Starting with two lifts in a small garage off Oates Drive, the shop quickly earned a reputation for meticulous work on European and domestic cars.",
-      "Over the years, we've grown into a full-service facility with state-of-the-art diagnostic equipment and a dedicated dyno room. We've served thousands of Dallas drivers, from BMW owners to Ford truck enthusiasts. Our team continues to invest in training and tools to stay ahead of automotive technology, all while maintaining the personal service that made us successful."
+      "Dallas Sport Auto Repair was founded in 1995 by master mechanic John Martinez, who wanted to create a shop where quality and customer care came first. Starting with just two lifts and a commitment to doing the job right, John built a reputation for diagnosing problems accurately and fixing them the first time. Over the years, the shop grew as loyal customers returned and referred their friends and family.",
+      "Today, we continue that tradition with a team of certified technicians who share the same passion for cars and service. We invest in the latest diagnostic equipment and ongoing training to stay ahead of automotive technology. Whether you drive a daily commuter or a weekend performance car, we treat every vehicle with the same attention to detail. We're proud to be a trusted part of the Dallas community."
     ],
     "highlight": {
-      "stat": "20+",
-      "label": "Years of Dedicated Service"
+      "stat": "25+",
+      "label": "Years Serving Dallas"
     },
     "coreValues": [
       {
         "title": "Integrity",
-        "description": "We never recommend unnecessary repairs. Our estimates are transparent and our work is guaranteed."
+        "description": "We always recommend only what your car truly needs, with transparent pricing and no hidden fees."
       },
       {
-        "title": "Expertise",
-        "description": "Continuous training and certification keep our team at the forefront of automotive technology."
-      },
-      {
-        "title": "Passion",
-        "description": "We love cars and it shows in the quality of our work. Every vehicle is treated like our own."
+        "title": "Excellence",
+        "description": "Our team continuously trains to master the latest technology and repair techniques."
       },
       {
         "title": "Community",
-        "description": "We support local Dallas events and strive to be a trusted neighbor, not just a business."
+        "description": "We support our neighbors and treat every customer like family."
+      },
+      {
+        "title": "Reliability",
+        "description": "We stand behind our work with a solid warranty and a commitment to on-time service."
       }
     ]
   },
   "contact": {
     "headline": "Get in Touch with Dallas Sport Auto Repair",
-    "subheadline": "Ready to schedule service or have a question? Call us or fill out the form below.",
+    "subheadline": "Ready to schedule service or have a question? Call or visit us today.",
     "primaryCta": "Call (214) 324-7338",
     "formCta": "Send Message",
     "serviceAreas": [
       "Dallas",
-      "Lakewood",
+      "Lake Highlands",
       "White Rock",
       "East Dallas",
       "Garland",
@@ -311,7 +313,7 @@
     ]
   },
   "social_proof": {
-    "rating": 4.2,
+    "rating": "",
     "reviews": null
   },
   "meta": {
